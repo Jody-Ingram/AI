@@ -1,4 +1,4 @@
-# AI Nexus
+# Universal AI Standards
 
 **Universal standards, governance, and security for AI agents.**
 

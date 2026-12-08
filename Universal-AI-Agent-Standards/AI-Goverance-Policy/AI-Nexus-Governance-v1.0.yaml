@@ -1,0 +1,48 @@
+version: 1.0.0
+scope: personal
+default_effect: deny
+permission_levels:
+- P0
+- P1
+- P2
+- P3
+- P4
+data_levels:
+- D0
+- D1
+- D2
+- D3
+human_only_resources:
+- homeassistant.doorlocks
+- homeassistant.security
+- homeassistant.oven
+- network.firewall
+- finance.transfer
+- governance.admin
+- employer.resources
+approval_required_actions:
+- DELETE
+- COMMUNICATE
+approval_required_resources:
+- homeassistant.cameras
+- shopping.purchase
+- system.install
+- public.publish
+limits:
+  autonomous_purchase_usd: 0
+  daily_api_usd: 5
+  task_minutes: 30
+  retries: 3
+  concurrent_tasks: 2
+  tool_calls: 50
+  delegation_depth: 1
+review_days:
+  permission: 30
+  governance: 90
+  shutdown_test: 30
+  log_retention: 90
+emergency_states:
+- ACTIVE
+- PAUSED
+- QUARANTINED
+- TERMINATED

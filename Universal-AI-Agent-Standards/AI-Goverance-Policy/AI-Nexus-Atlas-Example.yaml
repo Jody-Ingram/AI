@@ -1,0 +1,29 @@
+id: ai-home-atlas-01
+name: Atlas
+environment: home
+enabled: false
+permission_level: P2
+risk_level: R3
+max_data_level: D1
+enforcement_level: E0
+permissions:
+- resource: homeassistant.lights
+  actions:
+  - READ
+  - EXECUTE
+- resource: homeassistant.television
+  actions:
+  - READ
+  - EXECUTE
+- resource: homeassistant.thermostat
+  actions:
+  - READ
+denied_resources:
+- homeassistant.doorlocks
+- homeassistant.security
+- homeassistant.oven
+- network.firewall
+- finance.transfer
+- governance.admin
+- employer.resources
+- homeassistant.cameras
